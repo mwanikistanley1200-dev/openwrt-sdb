@@ -4,13 +4,12 @@ PKG_NAME:=sdb
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://github.com/yeryomin/student-database.git
-
+PKG_SOURCE_URL:=https://github.com/mwanikistanley1200-dev/student-database.git
 PKG_SOURCE_DATE:=2026-11-24-1
-PKG_SOURCE_VERSION:=2e2c444f0cb9f96983227b58acc3679347355dac
+PKG_SOURCE_VERSION:=de72b1daa91698ec5c0c97fa728ed4996e685b0f
 PKG_MIRROR_HASH:=skip
 
-PKG_MAINTAINER:=Roman Yeryomin <roman@advem.lv>
+PKG_MAINTAINER:=Stanley Mwaniki<mwanikistanley1200@gmail.com>
 
 include $(INCLUDE_DIR)/package.mk
 
